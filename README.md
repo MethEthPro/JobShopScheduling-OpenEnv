@@ -538,7 +538,7 @@ Once deployed, your space exposes:
 | `/health` | Health check |
 | `/ws` | WebSocket endpoint for persistent agent sessions |
 
-> The live HuggingFace Space is shown in `src/screenshots/hf_space.png`.
+> The live HuggingFace Space is shown in ![HuggingFace Space Status](src/screenshots/hf_space.png).
 
 ---
 
