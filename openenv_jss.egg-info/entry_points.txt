@@ -1,0 +1,2 @@
+[console_scripts]
+server = jss.server.app:main
