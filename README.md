@@ -513,7 +513,7 @@ if fig:
 
 Each horizontal bar represents one operation. Rows are jobs; colors represent machines.
 
-> Screenshots of Gantt charts for sample schedules are in `src/screenshots/`.
+> Screenshots of Gantt charts for sample schedules are in `src/screenshots/gantt_chart.png`.
 
 ---
 
@@ -538,7 +538,7 @@ Once deployed, your space exposes:
 | `/health` | Health check |
 | `/ws` | WebSocket endpoint for persistent agent sessions |
 
-> The live HuggingFace Space is shown in `src/screenshots/`.
+> The live HuggingFace Space is shown in `src/screenshots/hf_space.png`.
 
 ---
 
