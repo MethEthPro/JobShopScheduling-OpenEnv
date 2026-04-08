@@ -1,10 +1,23 @@
+---
+title: JSS Environment Server
+emoji: 💻
+colorFrom: red
+colorTo: red
+sdk: docker
+pinned: false
+app_port: 8000
+base_path: /web
+tags:
+  - openenv
+---
+
 # 🏭 Job Shop Scheduling (JSS) Environment
 
 > An OpenEnv-compatible reinforcement learning environment for the classical Job Shop Scheduling problem — built on FastAPI, served via Docker, and designed for LLM-based agent evaluation.
 
----
 
-## Table of Contents
+
+<!-- ## Table of Contents
 
 - [What is Job Shop Scheduling?](#what-is-job-shop-scheduling)
 - [Key Terms Explained](#key-terms-explained)
@@ -24,7 +37,7 @@
 - [.gitignore Recommendations](#gitignore-recommendations)
 - [Known Issues & Checks](#known-issues--checks)
 
----
+--- -->
 
 ## What is Job Shop Scheduling?
 

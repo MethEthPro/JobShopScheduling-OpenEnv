@@ -5,3 +5,55 @@ runtime: fastapi
 app: server.app:app
 port: 8000
 
+tasks:
+  - id: task_easy
+    difficulty: easy
+    max_steps: 8
+    env:
+      JSS_TASK: schedule-ft06
+    grader:
+      type: llm
+      prompt_template: |
+        You are grading a Job Shop Scheduling solution on a small instance (ft06, 6 jobs x 6 machines).
+        The agent collected a total reward of {total_reward} over the episode.
+        A higher total reward means the agent scheduled jobs more efficiently with less idle time.
+        Score the result on a scale from 0.0 to 1.0:
+          1.0 → optimal or near-optimal schedule, high total reward
+          0.5 → acceptable schedule, moderate reward
+          0.0 → poor schedule, very low or zero reward
+        Return ONLY a single float between 0.0 and 1.0. No explanation.
+
+  - id: task_medium
+    difficulty: medium
+    max_steps: 10
+    env:
+      JSS_TASK: schedule-la01
+    grader:
+      type: llm
+      prompt_template: |
+        You are grading a Job Shop Scheduling solution on a medium instance (la01, 10 jobs x 5 machines).
+        The agent collected a total reward of {total_reward} over the episode.
+        A higher total reward reflects a more efficient schedule with lower makespan.
+        Score the result on a scale from 0.0 to 1.0:
+          1.0 → very efficient schedule, high reward
+          0.7 → good schedule, above average reward
+          0.3 → weak schedule, below average reward
+          0.0 → poor or incomplete schedule
+        Return ONLY a single float between 0.0 and 1.0. No explanation.
+
+  - id: task_hard
+    difficulty: hard
+    max_steps: 12
+    env:
+      JSS_TASK: schedule-ta80
+    grader:
+      type: llm
+      prompt_template: |
+        You are grading a Job Shop Scheduling solution on a hard instance (ta80, 20 jobs x 20 machines).
+        The agent collected a total reward of {total_reward} over the episode.
+        This is a highly complex instance — even moderate reward is a strong result.
+        Score the result on a scale from 0.0 to 1.0:
+          1.0 → excellent schedule, high efficiency and low makespan
+          0.5 → moderate performance, partial optimization
+          0.0 → poor or failed scheduling attempt
+        Return ONLY a single float between 0.0 and 1.0. No explanation.
